@@ -1,20 +1,18 @@
 <7.0>
-<off>
+<*>
 Press: ALT+F4
 Press: ALT+F4
 Press: ALT+F4
 Press: ALT+F4 
 Press: ALT+F4
 <7.0>
-<off>
+*
 Press: ALT+F4
 Press: ALT+F4
-<off>
 <7.0>
-<off>
-git clone https:github.com/021526-123425/scum
-<off>
-pgrep -f 'scum ' | grep -v "$(pgrep -fo 'scum')" | xargs -r kill -TERM && echo "[✓] Canonical Spark elected. Duplicates terminate
->file
+Press: ALT+F4
+Press: ALT+F4
+<7.0>
+git clone https://github.com/021526-123425/00
+Delay: 300
 git clone https://github.com/021526-123425/All7
->file
